@@ -1,0 +1,1 @@
+Key.print_screenKey.print_screen<109>Key.ctrl_rKey.print_screenKey.print_screenKey.print_screen
